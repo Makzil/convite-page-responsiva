@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>O conto de alice</title>
+    <title>Convite Real - Missão da Masmorra</title>
     <style>
         * {
             margin: 0;
@@ -37,7 +37,7 @@
             min-height: 100vh;
             padding: 20px;
             position: relative;
-            overflow: hidden;
+            overflow-x: hidden;
         }
 
         body::before {
@@ -49,11 +49,11 @@
             height: 100%;
             background: linear-gradient(
                 135deg,
-                #4a0073 0%,
-                #7300a3 25%,
-                #9b59b6 50%,
-                #a373b6 75%,
-                #7300a3 100%
+                #1a0033 0%,
+                #4a0073 25%,
+                #7300a3 50%,
+                #5a0080 75%,
+                #2a0052 100%
             );
             background-size: 400% 400%;
             animation: aurora 15s ease infinite;
@@ -68,14 +68,14 @@
             width: 100%;
             height: 100%;
             background-image:
-                radial-gradient(2px 2px at 20% 30%, rgba(255, 255, 255, 0.9), transparent),
-                radial-gradient(2px 2px at 60% 70%, rgba(255, 200, 255, 0.8), transparent),
-                radial-gradient(1px 1px at 50% 50%, rgba(200, 255, 255, 0.8), transparent),
-                radial-gradient(2px 2px at 80% 10%, rgba(255, 150, 200, 0.8), transparent),
-                radial-gradient(1px 1px at 33% 80%, rgba(200, 255, 200, 0.7), transparent),
-                radial-gradient(2px 2px at 90% 60%, rgba(150, 200, 255, 0.8), transparent),
-                radial-gradient(1px 1px at 15% 60%, rgba(255, 255, 150, 0.8), transparent),
-                radial-gradient(2px 2px at 70% 20%, rgba(255, 180, 255, 0.8), transparent);
+                radial-gradient(2px 2px at 20% 30%, #fa74efe6, transparent),
+                radial-gradient(2px 2px at 60% 70%, rgba(224, 100, 255, 0.8), transparent),
+                radial-gradient(1px 1px at 50% 50%, rgba(255, 150, 250, 0.8), transparent),
+                radial-gradient(2px 2px at 80% 10%, rgba(255, 180, 0, 0.8), transparent),
+                radial-gradient(1px 1px at 33% 80%, rgba(200, 150, 255, 0.7), transparent),
+                radial-gradient(2px 2px at 90% 60%, rgba(255, 150, 255, 0.8), transparent),
+                radial-gradient(1px 1px at 15% 60%, rgba(237, 100, 255, 0.8), transparent),
+                radial-gradient(2px 2px at 70% 20%, rgba(247, 0, 255, 0.8), transparent);
             background-size: 200% 200%;
             opacity: 0.8;
             pointer-events: none;
@@ -86,31 +86,31 @@
         .orbe {
             position: fixed;
             border-radius: 50%;
-            filter: blur(60px);
+            filter: blur(50px);
             pointer-events: none;
             z-index: 0;
         }
 
         .orbe1 {
-            width: 250px;
-            height: 250px;
-            background: rgba(232, 180, 217, 0.4);
-            top: 15%;
-            left: 15%;
+            width: 200px;
+            height: 200px;
+            background: rgba(255, 0, 221, 0.3);
+            top: 10%;
+            left: 10%;
             animation: flutuar 12s infinite ease-in-out;
         }
 
         .orbe2 {
-            width: 200px;
-            height: 200px;
-            background: rgba(155, 143, 199, 0.4);
-            top: 65%;
-            right: 15%;
+            width: 150px;
+            height: 150px;
+            background: rgba(53, 3, 58, 0.3);
+            top: 60%;
+            right: 10%;
             animation: flutuar 14s infinite ease-in-out reverse;
         }
 
         .convite {
-            background: rgba(155, 143, 199, 0.9);
+            background: rgba(201, 116, 187, 0.85);
             border: 3px solid #e8b4d9;
             border-radius: 15px;
             padding: 40px;
@@ -123,7 +123,7 @@
         }
 
         .convite::before {
-            content: '⚔️';
+            content: '👑';
             position: absolute;
             top: -20px;
             right: -20px;
@@ -182,7 +182,7 @@
         }
 
         .info::before {
-            content: '🎲';
+            content: '📜';
             margin-right: 10px;
         }
 
@@ -223,7 +223,7 @@
         }
 
         .botoes button:hover {
-            background: #ffd4a3;
+            background: #ffa3f0;
         }
 
         .botoes button.aceitar {
@@ -237,16 +237,16 @@
 </head>
 <body>
     <div class="convite">
-        <h1 class="titulo">⚔️ Convite de Aventura ⚔️</h1>
-        <h2 class="subtitulo">O Conto de Alice</h2>
+        <h1 class="titulo">👑 Decreto Real 👑</h1>
+        <h2 class="subtitulo">Missão da Masmorra de Violett</h2>
 
         <div class="pergaminho">
-            <p><strong>Bravo Aventureiro,</strong></p>
+            <p><strong>Aos bravos e leais súditos do Reino de Violett,</strong></p>
             <p>
-                As terras de <strong>Violett</strong> clamam por heróis corajosos!
-                Dragões despertaram, e a masmorra os aguarda 12 almas valentes homenageadas em cada andar, 12 desafios,12 lutas e uma Missão
-                a ser comprida, protejam a garota ate o ultimo andar e descubram os segredos que a masmora esconde.
-
+                Por ordem de Sua Majestade, Rei Lione Violett, um chamado urgente ecoa pelas terras! Uma antiga masmorra, outrora selada, agora se agita com forças sombrias. Algo importante que deve retornar ao lar, deve ser escoltado pelos doze andares da masmorra, e trazido em segurança de volta ao reino.
+            </p>
+            <p>
+                Sua missão, nobre aventureiro, é garantir a segurança de algo importante que deve retornar ao lar durante sua jornada. Cada andar testará sua coragem e habilidade. A recompensa por este feito será generosa, um favor real e riquezas inimagináveis.
             </p>
         </div>
 
@@ -270,22 +270,25 @@
         </div>
 
         <p class="rodape">
-            "A aventura aguarda aqueles que ousam responder ao chamado!"
+            "Pela honra do Reino e a segurança de algo importante que deve retornar ao lar!"
         </p>
 
         <p class="assinatura">
-            — Mark
+            — Rei Lione Violett
         </p>
 
         <div class="botoes">
             <a href="https://youtu.be/WnOWVSYNMFw?si=WHyzku2_gZZb-1BM" target="_blank">
-                <button class="aceitar">Eu Aceito</button>
+                <button class="aceitar">Eu Aceito a Missão</button>
             </a>
             <a href="https://youtu.be/xTQQ1vfn68g?si=b9-WgkDARRRo7fWb" target="_blank">
-                <button class="recusar">Eu Recuso
-
-
-
-
-
-                *se vc leu seu cu e meu*
+                <button class="recusar">Recuso a Missão</button>
+            </a>
+        </div>
+    </div>
+    <div class="orbes">
+        <div class="orbe orbe1"></div>
+        <div class="orbe orbe2"></div>
+    </div>
+</body>
+</html>
